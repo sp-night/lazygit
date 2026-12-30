@@ -10,40 +10,40 @@
 gui:
   theme:
     activeBorderColor:
-      - "#e3a068"
+      - "#f3a562"
       - bold
     # Also the colour of the panel's title, so it is a text colour and not
     # `ui.border`, which is only measured as a line.
     inactiveBorderColor:
-      - "#767d88"
+      - "#838a95"
     searchingActiveBorderColor:
-      - "#e7cb8a"
+      - "#ebce8a"
       - bold
 
     optionsTextColor:
-      - "#7993cb"
+      - "#829fdf"
     defaultFgColor:
-      - "#c7cdd6"
+      - "#d0d6df"
 
     # No foreground here: the selected line keeps the colours that say what it is.
     selectedLineBgColor:
-      - "#313436"
+      - "#2d2f31"
     inactiveViewSelectedLineBgColor:
-      - "#26282a"
+      - "#1f2123"
 
     cherryPickedCommitFgColor:
-      - "#151719"
+      - "#0d0f10"
     cherryPickedCommitBgColor:
-      - "#7993cb"
+      - "#829fdf"
     markedBaseCommitFgColor:
-      - "#151719"
+      - "#0d0f10"
     markedBaseCommitBgColor:
-      - "#e7cb8a"
+      - "#ebce8a"
 
     unstagedChangesColor:
-      - "#e7cb8a"
+      - "#ebce8a"
 
   # lazygit gives each author a colour derived from their name, which no palette
   # controls. One quiet colour leaves the commit message in front.
   authorColors:
-    "*": "#8d949f"
+    "*": "#9ca4af"

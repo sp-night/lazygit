@@ -15,13 +15,13 @@ gui:
     # Also the colour of the panel's title, so it is a text colour and not
     # `ui.border`, which is only measured as a line.
     inactiveBorderColor:
-      - "#707471"
+      - "#838784"
     searchingActiveBorderColor:
       - "#f5c66b"
       - bold
 
     optionsTextColor:
-      - "#6e92de"
+      - "#789dea"
     defaultFgColor:
       - "#d3dad5"
 
@@ -34,7 +34,7 @@ gui:
     cherryPickedCommitFgColor:
       - "#050806"
     cherryPickedCommitBgColor:
-      - "#6e92de"
+      - "#789dea"
     markedBaseCommitFgColor:
       - "#050806"
     markedBaseCommitBgColor:
@@ -46,4 +46,4 @@ gui:
   # lazygit gives each author a colour derived from their name, which no palette
   # controls. One quiet colour leaves the commit message in front.
   authorColors:
-    "*": "#868b87"
+    "*": "#9ca19d"
