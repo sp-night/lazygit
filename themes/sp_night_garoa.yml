@@ -1,0 +1,49 @@
+# SP Night — Garoa
+# A mesma janela, vista através do chuvisco. Cinza chapado — a garoa não esfria a cidade, ela desbota.
+#
+# Generated from the SP Night palette — do not edit by hand.
+# https://github.com/sp-night/lazygit
+#
+# install: ~/.config/lazygit/sp_night_garoa.yml
+# enable:  export LG_CONFIG_FILE="$HOME/.config/lazygit/config.yml,$HOME/.config/lazygit/sp_night_garoa.yml"
+
+gui:
+  theme:
+    activeBorderColor:
+      - "#f3a562"
+      - bold
+    # Also the colour of the panel's title, so it is a text colour and not
+    # `ui.border`, which is only measured as a line.
+    inactiveBorderColor:
+      - "#838a95"
+    searchingActiveBorderColor:
+      - "#ebce8a"
+      - bold
+
+    optionsTextColor:
+      - "#829fdf"
+    defaultFgColor:
+      - "#d0d6df"
+
+    # No foreground here: the selected line keeps the colours that say what it is.
+    selectedLineBgColor:
+      - "#2d2f31"
+    inactiveViewSelectedLineBgColor:
+      - "#1f2123"
+
+    cherryPickedCommitFgColor:
+      - "#0d0f10"
+    cherryPickedCommitBgColor:
+      - "#829fdf"
+    markedBaseCommitFgColor:
+      - "#0d0f10"
+    markedBaseCommitBgColor:
+      - "#ebce8a"
+
+    unstagedChangesColor:
+      - "#ebce8a"
+
+  # lazygit gives each author a colour derived from their name, which no palette
+  # controls. One quiet colour leaves the commit message in front.
+  authorColors:
+    "*": "#9ca4af"
