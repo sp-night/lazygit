@@ -1,0 +1,55 @@
+---
+spn:
+  version: "1.4.0"
+  matrix: [flavor]
+  filename: "themes/sp_night_{{ .Flavor }}.yml"
+---
+# SP Night — {{ .FlavorLabel }}
+# {{ .FlavorDesc }}
+#
+# Generated from the SP Night palette — do not edit by hand.
+# {{ .Repo }}
+#
+# install: {{ .Install }}
+# enable:  {{ .Activate }}
+
+gui:
+  theme:
+    activeBorderColor:
+      - "{{ .R.ui.border_active }}"
+      - bold
+    # Also the colour of the panel's title, so it is a text colour and not
+    # `ui.border`, which is only measured as a line.
+    inactiveBorderColor:
+      - "{{ .R.ui.fg_muted }}"
+    searchingActiveBorderColor:
+      - "{{ .R.ui.match }}"
+      - bold
+
+    optionsTextColor:
+      - "{{ .R.ui.accent_alt }}"
+    defaultFgColor:
+      - "{{ .R.ui.fg }}"
+
+    # No foreground here: the selected line keeps the colours that say what it is.
+    selectedLineBgColor:
+      - "{{ .R.ui.selection }}"
+    inactiveViewSelectedLineBgColor:
+      - "{{ .R.ui.panel }}"
+
+    cherryPickedCommitFgColor:
+      - "{{ .R.ui.on_accent }}"
+    cherryPickedCommitBgColor:
+      - "{{ .R.ui.accent_alt }}"
+    markedBaseCommitFgColor:
+      - "{{ .R.ui.on_accent }}"
+    markedBaseCommitBgColor:
+      - "{{ .R.diagnostic.warn }}"
+
+    unstagedChangesColor:
+      - "{{ .R.git.modified }}"
+
+  # lazygit gives each author a colour derived from their name, which no palette
+  # controls. One quiet colour leaves the commit message in front.
+  authorColors:
+    "*": "{{ .R.ui.fg_dim }}"
